@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"iuh.CNTT.KTPM","l":"Course"},{"p":"iuh.CNTT.KTPM","l":"CourseList"},{"p":"iuh.CNTT.KTPM","l":"TestCourse"}];updateSearchResults();
